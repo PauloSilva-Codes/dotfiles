@@ -1,0 +1,21 @@
+config-file		    =	 ~/.config/ghostty/keybinds
+theme			    =	Kanso Ink
+font-family 		    = 	D2KodingLigature Nerd Font Mono
+font-size 		    = 	 14
+
+window-padding-x            =    10,10
+window-padding-y            =    10,10
+
+mouse-hide-while-typing	    =	 true
+gtk-tabs-location	    =	 bottom
+scrollback-limit	    =	 10000
+window-theme		    =	 system
+focus-follows-mouse	    =	 true
+background-opacity 	    =    0.96
+background-blur 	    = 	 true
+cursor-style 		    =    block
+shell-integration-features  =    no-cursor
+desktop-notifications	    =	 false
+window-theme           	    =  ghostty
+fullscreen		    =    true
+

@@ -1,0 +1,3 @@
+keybind = performable:ctrl+a>c=copy_to_clipboard
+keybind = performable:ctrl+v=paste_from_clipboard
+keybind = performable:ctrl+t=new_tab

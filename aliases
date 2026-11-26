@@ -1,0 +1,11 @@
+# Atalhos
+alias d="cd ~/Documents"
+alias dl="cd ~/Downloads"
+alias dt="cd ~/Desktop"
+alias p="cd ~/projects"
+alias g="git"
+alias cl="clear"
+alias cat="bat"
+alias cd="z"
+alias ls="eza -lh --icons --group-directories-first"
+alias ff="fzf"
