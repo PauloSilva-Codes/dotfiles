@@ -1,0 +1,51 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "auto",
+    "source": "~/.config/fastfetch/'dark academia.jpg'",
+    "height": 16,
+    "padding": {
+      "top": 1,
+      "right": 2,
+      "bottom": 2,
+    },
+  },
+  "display": {
+    "separator": " ",
+  },
+  "modules": [
+    "break",
+    "break",
+    {
+      "type": "title",
+      "key": "🗃 ",
+      "keyColor": "33", // = color3
+    },
+    "separator",
+    "break",
+    "os",
+    "packages",
+    "kernel",
+    "shell",
+    "terminal",
+    "terminalfont",
+    "uptime",
+
+    "break",
+    "break",
+    "break",
+    {
+      "type": "colors",
+      "key": "❍ ",
+      "keyColor": "33",
+      "paddingLeft": 14,
+      "symbol": "circle",
+      "block": {
+        "width": 10,
+      },
+    },
+    "break",
+    "break",
+    "break",
+  ],
+}

@@ -120,6 +120,7 @@ alias g="git"
 alias ll="ls -la"
 alias gs="git status"
 
+
 eval "$(zoxide init zsh)"
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
 eval "$(try init ~/lab)"
