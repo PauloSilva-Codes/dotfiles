@@ -1,7 +1,7 @@
 config-file		    =	 ~/.config/ghostty/keybinds
 theme			    =	Kanso Ink
-font-family 		    = 	DepartureMono Nerd Font
-font-size 		    = 	 14
+font-family 		    = 	D2KodingLigature Nerd Font Mono
+font-size 		    = 	 13
 
 window-padding-x            =    10,10
 window-padding-y            =    10,10

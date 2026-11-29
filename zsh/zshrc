@@ -110,7 +110,6 @@ source $ZSH/oh-my-zsh.sh
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 alias cl="clear"
 alias cat="bat"
-alias cd="z"
 alias ls="eza -lh --icons --group-directories-first"
 alias ff="fzf"
 alias d="cd ~/Documentos"
@@ -122,9 +121,10 @@ alias gs="git status"
 alias gm="git commit -m"
 
 
+
 eval "$(zoxide init zsh)"
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
-eval "$(try init ~/lab)"
+eval "$(try init ~/Lab)"
 
 # try-rs integration
 source '/home/paulosilva/.config/try-rs/try-rs.zsh'
