@@ -1,21 +1,51 @@
 config-file		    =	 ~/.config/ghostty/keybinds
-theme			    =	Kanso Ink
-font-family 		    = 	D2KodingLigature Nerd Font Mono
-font-size 		    = 	 13
 
-window-padding-x            =    10,10
-window-padding-y            =    10,10
+# Tema
+theme = Kanagawabones
+minimum-contrast = 1.1
+selection-invert-fg-bg = false
 
-mouse-hide-while-typing	    =	 true
-gtk-tabs-location	    =	 bottom
-scrollback-limit	    =	 10000
-window-theme		    =	 system
-focus-follows-mouse	    =	 true
-background-opacity 	    =    0.96
-background-blur 	    = 	 true
-cursor-style 		    =    block
-shell-integration-features  =    no-cursor
-desktop-notifications	    =	 false
-window-theme           	    =  ghostty
-fullscreen		    =    false
+# Fonte
+font-family = JetBrainsMono Nerd Font Mono
+font-style = Regular
+font-size = 13
+adjust-cell-height = 12%
+# font-feature = -calt         # descomente para desligar ligaduras
 
+# Janelas
+window-theme = ghostty
+window-padding-x = 16
+window-padding-y = 14
+window-padding-balance = true
+window-padding-color = extend
+window-inherit-working-directory = true
+confirm-close-surface = false
+resize-overlay = never
+gtk-toolbar-style = flat
+gtk-tabs-location = bottom
+fullscreen = true
+
+# Fundo
+background-opacity = 0.96
+#  sem efeito no GNOME; só funciona no KDE
+background-blur = true
+
+# Cursor
+cursor-style = "block"
+cursor-style-blink = false
+cursor-opacity = 0.9
+shell-integration-features = no-cursor
+
+# Splits
+unfocused-split-opacity = 0.8
+# ajuste para combinar com o tema
+split-divider-color = #54546d
+
+# Mouse e cópia
+mouse-scroll-multiplier = 0.95
+mouse-hide-while-typing = true
+focus-follows-mouse = true
+copy-on-select = clipboard
+
+# Notificações
+desktop-notifications = false

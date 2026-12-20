@@ -118,13 +118,13 @@ alias p="cd ~/Projetos"
 alias g="git"
 alias ll="ls -la"
 alias gs="git status"
-alias gm="git commit -m"
+alias gmm="git commit -m"
 
 
 
 eval "$(zoxide init zsh)"
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
-eval "$(try init ~/Lab)"
+eval "$(try init ~/Labs/)"
 
 # try-rs integration
 source '/home/paulosilva/.config/try-rs/try-rs.zsh'
