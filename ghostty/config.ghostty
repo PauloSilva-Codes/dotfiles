@@ -23,7 +23,7 @@ confirm-close-surface = false
 resize-overlay = never
 gtk-toolbar-style = flat
 gtk-tabs-location = bottom
-fullscreen = true
+fullscreen = false
 
 # Fundo
 background-opacity = 0.96
